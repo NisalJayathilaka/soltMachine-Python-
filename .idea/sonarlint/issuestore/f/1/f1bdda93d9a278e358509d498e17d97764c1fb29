@@ -1,0 +1,5 @@
+
+Cpython:S1481,"%Remove the unused local variable "i".(Ç§¡v8¡½€˜3
+Fpython:S14813"'Remove the unused local variable "row".(„¦·ı8¡½€˜3
+Kpython:S14810"'Remove the unused local variable "col".(®×©«ûÿÿÿÿ8¡½€˜3
+epython:S3457"EAdd replacement fields or use a normal string instead of an f-string.( ä­Å8¡½€˜3
